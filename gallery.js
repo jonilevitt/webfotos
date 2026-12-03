@@ -17,6 +17,7 @@ function updateButton() {
 }
 function advance(direction = 1) {
   current = (current + direction + slides.length) % slides.length;
+  carousel.classList.toggle("show-fabrics", current === 2);
   slides.forEach((slide, index) => {
     slide.classList.toggle('is-active', index === current);
     slide.setAttribute('aria-hidden', String(index !== current));
