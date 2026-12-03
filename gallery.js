@@ -8,7 +8,11 @@ let current = 0;
 let paused = reducedMotion.matches;
 let timer;
 function updateButton() {
-  pauseButton.textContent = paused ? 'Reproducir ▶' : 'Pausar ⏸';
+  pauseButton.innerHTML = paused
+    ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7Z" fill="currentColor"/></svg>'
+    : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3"/></svg>';
+  pauseButton.title = paused ? 'Reproducir carrusel' : 'Pausar carrusel';
+  pauseButton.setAttribute('aria-pressed', String(paused));
   pauseButton.setAttribute('aria-label', paused ? 'Reproducir carrusel' : 'Pausar carrusel');
 }
 function advance(direction = 1) {

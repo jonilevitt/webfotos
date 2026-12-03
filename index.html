@@ -6,7 +6,7 @@
   <meta name="description" content="Estudio de fotografía y video en Buenos Aires para marcas textiles, de interiorismo y decoración. Producciones para catálogos, tiendas online y redes.">
   <meta name="color-scheme" content="light">
   <title>Estudio Joni Levitt — Fotografía para textiles, interiorismo y decoración</title>
-  <link rel="stylesheet" href="styles.css?v=20261203-instagram">
+  <link rel="stylesheet" href="styles.css?v=20261203-controls-right">
 </head>
 <body>
   <header class="header">
@@ -17,7 +17,7 @@
     <section id="miradas" class="gallery" aria-label="Portfolio de fotografía">
       <figure class="photo photo-main"><div class="hero-carousel" aria-label="Fotografías de interiores y textiles"><img src="assets/interior-joni-levitt.jpg" alt="Dormitorio con textiles blancos y terracota, iluminado con luz natural" width="1200" height="1800" fetchpriority="high"><img class="hero-slide hero-slide-next" src="assets/telas-joni-levitt.jpg" alt="Muestrarios de telas de distintos colores" width="2000" height="1333" aria-hidden="true"><div class="hero-copy"><h1>Estudio de<br>fotografía</h1><p>PRODUCTO · VIDEO · RETRATOS · CONTENIDO</p></div>
         <button class="slide-prev" type="button" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button><button class="slide-next" type="button" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></button>
-        </div><figcaption><span class="hero-title">01 / Luz de hogar</span><span class="hero-category">Interiores</span></figcaption><a class="instagram-link hero-instagram" href="https://www.instagram.com/estudiojonilevitt/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Estudio Joni Levitt (abre en otra pestaña)"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg></a><button class="carousel-pause" type="button" aria-label="Pausar carrusel">Pausar ⏸</button></figure>
+        </div><figcaption><span class="hero-title">01 / Luz de hogar</span><span class="hero-category">Interiores</span></figcaption><div class="hero-controls" aria-label="Redes y controles"><a class="instagram-link hero-instagram" href="https://www.instagram.com/estudiojonilevitt/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Estudio Joni Levitt (abre en otra pestaña)"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg></a><button class="carousel-pause" type="button" aria-label="Pausar carrusel">Pausar ⏸</button><a class="whatsapp-bubble" href="https://web.whatsapp.com/send?phone=5491133953227" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp al estudio: 11 3395 3227 (abre en otra pestaña)" title="Escribinos por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 .9A15 15 0 0 0 3.2 23.7L1.1 31l7.5-2A15.1 15.1 0 1 0 16 .9Zm0 27.6a12.5 12.5 0 0 1-6.4-1.8l-.5-.3-4.4 1.2 1.2-4.3-.3-.5A12.5 12.5 0 1 1 16 28.5Zm6.9-9.4c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.4-.2.3-.5.3-.9.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.6c.1-.3 0-.5 0-.7l-1.2-2.8c-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.8c.2.2 2.7 4.1 6.5 5.7.9.4 1.6.6 2.2.8.9.3 1.7.2 2.3.1.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.7-.5Z"/></svg></a></div></figure>
       <div id="portfolio" class="portfolio-heading"><h2>Portfolio</h2><p class="portfolio-empty" hidden></p></div>
       <div class="photo-pair">
         <figure class="photo" data-work-category="contenido"><img class="cushion-photo" src="assets/almohadones-joni-levitt.jpg" alt="Persona sosteniendo una pila de almohadones de colores" width="1333" height="2000" loading="lazy"><figcaption><span>02 / Color y formas</span><span>Producto</span></figcaption></figure>
@@ -44,7 +44,7 @@
     </section>
   </main>
   <footer><a href="#inicio">Joni Levitt</a><span>Estudio de fotografía y video</span><a href="#inicio">Volver arriba ↑</a></footer>
-  <script src="gallery.js?v=20261203-categories"></script>
+  <script src="gallery.js?v=20261203-icon-controls"></script>
 <script>
 (function(){
   function fitBrandTagline(){
@@ -60,6 +60,10 @@
   document.fonts.ready.then(fitBrandTagline);
   window.addEventListener('resize',fitBrandTagline);
 })();
+</script>
+
+<script>
+if(window.matchMedia('(max-width: 767px)').matches){document.querySelector('.whatsapp-bubble').href='https://wa.me/5491133953227';}
 </script>
 </body>
 </html>
