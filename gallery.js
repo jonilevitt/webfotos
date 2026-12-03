@@ -17,9 +17,11 @@ function updateButton() {
 }
 function advance(direction = 1) {
   current = (current + direction + slides.length) % slides.length;
-  carousel.classList.toggle('show-next', current === 1);
-  slides.forEach((slide, index) => slide.setAttribute('aria-hidden', String(index !== current)));
-  title.textContent = current === 0 ? '01 / Luz de hogar' : '02 / Color y materia';
+  slides.forEach((slide, index) => {
+    slide.classList.toggle('is-active', index === current);
+    slide.setAttribute('aria-hidden', String(index !== current));
+  });
+  title.textContent = ['Luz de hogar', 'Color y materia', 'Rosa y mostaza'][current];
   category.textContent = current === 0 ? 'Interiores' : 'Textiles';
 }
 function schedule() {
@@ -29,6 +31,7 @@ function schedule() {
 pauseButton.addEventListener('click', () => { paused = !paused; updateButton(); schedule(); });
 document.addEventListener('visibilitychange', schedule);
 reducedMotion.addEventListener('change', event => { paused = event.matches; updateButton(); schedule(); });
+slides.forEach((slide, index) => { slide.classList.toggle('is-active', index === 0); slide.setAttribute('aria-hidden', String(index !== 0)); });
 updateButton();
 schedule();
 
