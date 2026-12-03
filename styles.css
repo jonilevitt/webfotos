@@ -129,3 +129,7 @@ button:focus-visible,.site-menu summary:focus-visible{outline:2px solid white;ou
  .hero-copy p{font-size:12px;letter-spacing:.04em}
  .photo-main>.carousel-pause{bottom:16px}
 }
+
+.header .site-menu nav{gap:4px;max-height:calc(100svh - 150px);overflow-y:auto}.site-menu nav a{width:100%;min-height:40px}.portfolio-heading{width:min(1000px,88%);margin:54px auto 0;scroll-margin-top:30px}.portfolio-heading h2{font-size:24px;font-weight:400;letter-spacing:-.5px;margin-bottom:20px}.portfolio-empty{font-size:16px;color:var(--muted);line-height:1.7;padding:25px 0}.gallery>.photo-pair{margin-top:24px}[hidden]{display:none!important}@media(max-width:600px){.header .site-menu nav{gap:0;top:56px;padding:18px 24px;max-height:calc(100svh - 130px)}.header .site-menu nav a{min-height:40px}.portfolio-heading{width:calc(100% - 40px);margin-top:32px}}
+
+.photo-main>.hero-instagram{position:absolute;z-index:3;bottom:28px;left:4.5%;width:44px;height:44px;border:1px solid #ffffff70;border-radius:50%;background:#0002;color:white;display:flex;align-items:center;justify-content:center}.hero-instagram svg{width:22px;height:22px}.hero-instagram:hover{color:white;background:#0005}.hero-instagram:focus-visible{outline:2px solid white;outline-offset:4px}@media(max-width:700px){.photo-main>.hero-instagram{left:24px;bottom:16px}}

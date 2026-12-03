@@ -32,3 +32,19 @@ document.querySelector('.slide-prev').addEventListener('click', () => { advance(
 document.querySelector('.slide-next').addEventListener('click', () => { advance(1); schedule(); });
 document.querySelectorAll('.site-menu nav a').forEach(link => link.addEventListener('click', () => { document.querySelector('.site-menu').open = false; }));
 document.addEventListener('keydown', event => { if(event.key === 'Escape') document.querySelector('.site-menu').open = false; });
+
+const categoryNames = {all:'Portfolio',producto:'Producto',video:'Video',retratos:'Retratos',contenido:'Contenido',personal:'Personal'};
+document.querySelectorAll('[data-category]').forEach(link => link.addEventListener('click', () => {
+  const category = link.dataset.category;
+  let visible = 0;
+  document.querySelectorAll('[data-work-category]').forEach(work => {
+    const matches = category === 'all' || work.dataset.workCategory === category;
+    work.hidden = !matches;
+    if(matches) visible++;
+  });
+  document.querySelector('.portfolio-heading h2').textContent = categoryNames[category];
+  const empty = document.querySelector('.portfolio-empty');
+  empty.hidden = visible > 0;
+  empty.textContent = category === 'personal' ? 'Próximamente, una selección de proyectos personales.' : 'Próximamente, una selección de trabajos de esta categoría.';
+  document.querySelector('.photo-pair').hidden = visible === 0;
+}));
