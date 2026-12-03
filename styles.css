@@ -146,3 +146,5 @@ button:focus-visible,.site-menu summary:focus-visible{outline:2px solid white;ou
 .hero-carousel:before{display:none}
 .photo-main .hero-carousel img.hero-slide-fabrics{object-fit:cover;object-position:50% 66%;transform:none;mask-image:none;-webkit-mask-image:none;background:none}
 @media(max-width:700px){.photo-main .hero-carousel img.hero-slide-fabrics{object-position:50% 65%}}
+
+@media(min-width:701px){.photo-main .hero-carousel img.hero-slide-fabrics{object-position:center}}
