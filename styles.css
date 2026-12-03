@@ -141,8 +141,3 @@ button:focus-visible,.site-menu summary:focus-visible{outline:2px solid white;ou
 .hero-controls{position:absolute;z-index:30;right:24px;bottom:24px;display:flex;align-items:center;gap:10px}.hero-controls>.hero-instagram,.hero-controls>.carousel-pause,.hero-controls>.whatsapp-bubble{position:static;inset:auto;transform:none;display:flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;min-height:44px;margin:0;padding:10px;border:1px solid #ffffff90;border-radius:50%;color:white;background:#0003;box-shadow:none}.hero-controls>.whatsapp-bubble{background:#25d366;border-color:#fff}.hero-controls svg{width:22px;height:22px}.hero-controls>.whatsapp-bubble svg{width:25px;height:25px}@media(max-width:700px){.hero-controls{right:24px;bottom:18px;gap:10px}}
 
 .photo-main .hero-carousel>img{opacity:0}.photo-main .hero-carousel>img.is-active{opacity:1}.photo-main .hero-carousel>img.hero-slide-fabrics{object-position:50% 66%}@media(max-width:700px){.photo-main .hero-carousel>img.hero-slide-fabrics{object-position:50% 65%}}
-
-/* Show more of the portrait fabric photograph on wide screens. */
-@media(min-width:701px){
- .photo-main .hero-carousel>img.hero-slide-fabrics{object-fit:contain;object-position:75% center;background:#e9e5e1}
-}
