@@ -148,3 +148,9 @@ button:focus-visible,.site-menu summary:focus-visible{outline:2px solid white;ou
  .hero-carousel.show-fabrics:before{opacity:1}
  .photo-main .hero-carousel>img.hero-slide-fabrics{object-fit:contain;object-position:68% center;transform:scale(1.55);transform-origin:68% 62%;background:transparent}
 }
+
+/* Neutral extension of the fabric photograph, without a duplicate image. */
+@media(min-width:701px){
+ .hero-carousel:before{background:linear-gradient(90deg,#eee9e5,#eae6e2);filter:none;inset:0}
+ .photo-main .hero-carousel>img.hero-slide-fabrics{mask-image:linear-gradient(to right,transparent 0%,#000 8%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 8%,#000 92%,transparent 100%)}
+}
