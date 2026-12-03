@@ -142,17 +142,7 @@ button:focus-visible,.site-menu summary:focus-visible{outline:2px solid white;ou
 
 .photo-main .hero-carousel img{opacity:0}.photo-main .hero-carousel img.is-active{opacity:1}.photo-main .hero-carousel img.hero-slide-fabrics{object-position:50% 66%}@media(max-width:700px){.photo-main .hero-carousel img.hero-slide-fabrics{object-position:50% 65%}}
 
-/* Intermediate desktop framing, with a soft photographic background. */
-@media(min-width:701px){
- .hero-carousel:before{content:"";position:absolute;inset:-40px;background:url('assets/telas-rosa-mostaza-joni-levitt.jpg') center 66%/cover no-repeat;filter:blur(32px);opacity:0;transition:opacity 900ms ease;z-index:-1}
- .hero-carousel.show-fabrics:before{opacity:1}
- .photo-main .hero-carousel img.hero-slide-fabrics{object-fit:contain;object-position:68% center;transform:scale(1.55);transform-origin:68% 62%;background:transparent}
-}
-
-/* Neutral extension of the fabric photograph, without a duplicate image. */
-@media(min-width:701px){
- .hero-carousel:before{background:linear-gradient(90deg,#eee9e5,#eae6e2);filter:none;inset:0}
- .photo-main .hero-carousel img.hero-slide-fabrics{mask-image:linear-gradient(to right,transparent 0%,#000 8%,#000 92%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 8%,#000 92%,transparent 100%)}
-}
-
-@media(min-width:701px){.hero-carousel:before{display:none}.photo-main .hero-carousel img.hero-slide-fabrics{object-fit:cover;object-position:center;transform:none;mask-image:none;-webkit-mask-image:none;background:none}}
+/* Original photograph: preserve the actual textile colors and texture. */
+.hero-carousel:before{display:none}
+.photo-main .hero-carousel img.hero-slide-fabrics{object-fit:cover;object-position:50% 66%;transform:none;mask-image:none;-webkit-mask-image:none;background:none}
+@media(max-width:700px){.photo-main .hero-carousel img.hero-slide-fabrics{object-position:50% 65%}}
